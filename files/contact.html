@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Page title and description: these are what Google shows in search results -->
+  <title>Contact Us | Computer Institute in Dehradun | Himalayan Computer Institute</title>
+  <meta name="description" content="Contact Himalayan Computer Institute, a computer institute in Dehradun. Three branches, click-to-call phone numbers, WhatsApp and an enquiry form.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+  <!-- Top bar + menu: built by js/site.js (same on every page) -->
+  <div id="site-header"></div>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Visit any of our three branches in Dehradun, call us or send an enquiry.</p>
+      </div>
+    </section>
+
+    <!-- ===== BRANCHES (addresses come from js/site.js) ===== -->
+    <section class="section">
+      <div class="container center">
+        <h2 class="section-title">Our Branches</h2>
+        <p class="section-lead">Three branches of Himalayan Computer Institute in Dehradun.</p>
+        <div class="branch-grid" data-branch-list></div>
+      </div>
+    </section>
+
+    <!-- ===== PHONE + ENQUIRY FORM ===== -->
+    <section class="section section-alt">
+      <div class="container contact-split">
+        <div class="contact-box">
+          <h3>Call or WhatsApp</h3>
+          <p>Tap a number to call us directly.</p>
+          <!-- Phone numbers come from js/site.js -->
+          <div class="phone-list" data-phone-list></div>
+          <a class="btn btn-wa" data-wa="Hello, I want to know about your courses." href="#">💬 Chat on WhatsApp</a>
+        </div>
+
+        <div class="contact-box">
+          <h3>Send an Enquiry</h3>
+          <p>Fill in the form and it will open WhatsApp with your details, so we can reply quickly.</p>
+          <form id="enquiry-form">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name">
+
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" placeholder="10-digit mobile number">
+
+            <label for="course">Course you are interested in</label>
+            <!-- When you add a new course, add an <option> here too -->
+            <select id="course" name="course">
+              <option>Basic Computer</option>
+              <option>Tally Prime with GST</option>
+              <option>Hindi &amp; English Typing</option>
+              <option>Advanced Computer</option>
+              <option>Advance Tally (+4 Software)</option>
+              <option>SAP</option>
+              <option>Python Programming</option>
+              <option>Data Analysis Course</option>
+              <option>AI Full Course</option>
+              <option>Stock Market Course</option>
+              <option>English Speaking Course</option>
+              <option>Digital Marketing</option>
+              <option>Mastery in Computer</option>
+              <option>Not sure yet</option>
+            </select>
+
+            <label for="branch">Preferred branch</label>
+            <select id="branch" name="branch" data-branch-select></select>
+
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" placeholder="Write your question here"></textarea>
+
+            <button class="btn" type="submit">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer + WhatsApp button: built by js/site.js (same on every page) -->
+  <div id="site-footer"></div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
